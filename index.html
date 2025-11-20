@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>🌐 Alghareeb Number</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Tahoma, sans-serif; background:#0f172a; color:#e5e7eb; margin:0; }
+    header { background:#111827; padding:40px 20px; text-align:center; }
+    header h1 { font-size:42px; color:#93c5fd; margin:0 0 10px; }
+    header p { margin:0; color:#cbd5e1; font-size:18px; }
+    nav { background:#1f2937; padding:16px; text-align:center; position:sticky; top:0; }
+    nav a { color:#fff; margin:0 15px; text-decoration:none; font-size:18px; font-weight:bold; }
+    nav a:hover { color:#60a5fa; }
+    section { background:#1f2937; border-radius:14px; padding:30px; margin:25px auto; max-width:1000px; box-shadow:0 6px 24px rgba(0,0,0,0.25); }
+    h2 { color:#3b82f6; font-size:28px; margin-bottom:20px; }
+    p { font-size:17px; line-height:1.6; }
+    .grid { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+    .card { background:#0b1220; border:1px solid #334155; border-radius:14px; padding:20px; flex:1 1 280px; min-width:260px; }
+    .card h3 { margin:0 0 10px; font-size:22px; color:#10b981; }
+    .card p { color:#cbd5e1; font-size:15px; }
+    .price { font-weight:800; color:#f59e0b; margin-top:8px; }
+    .btn { display:inline-block; margin-top:12px; padding:12px 18px; border-radius:12px; font-weight:800; border:none; cursor:pointer; font-size:16px; }
+    .btn-primary { background:#3b82f6; color:#fff; }
+    .btn-secondary { background:#10b981; color:#062b2b; }
+    .btn-outline { background:transparent; color:#93c5fd; border:1px solid #334155; }
+    footer { background:#111827; color:#94a3b8; padding:20px; text-align:center; margin-top:40px; border-top:1px solid #1f2937; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌐 Alghareeb Number</h1>
+    <p>منصة متكاملة لشراء الأرقام، الاطلاع على العروض، والتواصل المباشر مع الإدارة</p>
+  </header>
+
+  <nav>
+    <a href="#buy">شراء</a>
+    <a href="#offers">عروض</a>
+    <a href="#contact">تواصل بالإدارة</a>
+  </nav>
+
+  <!-- قسم شراء -->
+  <section id="buy">
+    <h2>🛒 قسم شراء</h2>
+    <p>اختر الباقة المناسبة لك:</p>
+    <div class="grid">
+      <div class="card">
+        <h3>باقـة يومية</h3>
+        <p>رقم صالح لمدة 24 ساعة مع استقبال الأكواد.</p>
+        <div class="price">السعر: 3$</div>
+        <button class="btn btn-primary">شراء الآن</button>
+      </div>
+      <div class="card">
+        <h3>باقـة أسبوعية</h3>
+        <p>رقم صالح لمدة 7 أيام مع استقبال غير محدود.</p>
+        <div class="price">السعر: 9$</div>
+        <button class="btn btn-primary">شراء الآن</button>
+      </div>
+      <div class="card">
+        <h3>باقـة شهرية</h3>
+        <p>رقم صالح لمدة 30 يوم مع دعم كامل.</p>
+        <div class="price">السعر: 20$</div>
+        <button class="btn btn-primary">شراء الآن</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم عروض -->
+  <section id="offers">
+    <h2>🎁 قسم عروض</h2>
+    <p>عروض مميزة متجددة:</p>
+    <div class="grid">
+      <div class="card">
+        <h3>خصم 50%</h3>
+        <p>على الباقة الأسبوعية لفترة محدودة.</p>
+      </div>
+      <div class="card">
+        <h3>رقم إضافي مجاني</h3>
+        <p>مع كل باقة شهرية يتم شراؤها.</p>
+      </div>
+      <div class="card">
+        <h3>تجربة مجانية</h3>
+        <p>احصل على رقم مجاني لمدة 24 ساعة للتجربة.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم تواصل -->
+  <section id="contact">
+    <h2>📞 تواصل بالإدارة</h2>
+    <p>للتواصل المباشر مع الإدارة اضغط الزر:</p>
+    <button class="btn btn-secondary" onclick="window.location.href='https://t.me/V_I_p_R1'">فتح التليجرام</button>
+  </section>
+
+  <footer>
+    جميع الحقوق محفوظة © Alghareeb Number
+  </footer>
+
+</body>
+</html>
